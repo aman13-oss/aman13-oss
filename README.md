@@ -16,7 +16,7 @@
 
 - 🎓 **B.Tech CSE** student
 - 💻 **Learning:** Data Analytics, Data Science & Machine Learning
-- 🧠 **Languages:** C, C++, Java, Python, JavaScript
+- 🧠 **Languages:** C, C++, Python, 
 - 📊 **Interested in:** Data Analysis, Data Visualization & Problem Solving
 - 🤖 **Exploring:** Machine Learning
 - 🚀 **Currently:** Building practical projects for learning and improving my skills
