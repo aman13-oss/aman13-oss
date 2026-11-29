@@ -98,32 +98,6 @@
 
 ---
 
-## 💻 Coding Profile
-
-<p align="center">
-  <a href="https://codolio.com/profile/15_As_13">
-    <img src="https://img.shields.io/badge/Codolio-Profile-blue?style=for-the-badge" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://codolio.com/profile/15_As_13">
-    View my Coding Profile →
-  </a>
-</p>
-
----
-
-## 🧩 LeetCode Stats
-
-<p align="center">
-  <a href="https://leetcode.com/u/Q61WnXNeP7/">
-    <img src="https://leetcard.jacoblin.cool/Q61WnXNeP7?theme=dark&ext=heatmap&font=Baloo%202" alt="LeetCode Stats with Heatmap" />
-  </a>
-</p>
-
----
-
 ## ✍️ Developer Quote
 
 <p align="center">
